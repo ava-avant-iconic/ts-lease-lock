@@ -1,0 +1,39 @@
+{
+  "name": "ts-lease-lock",
+  "version": "1.0.0",
+  "description": "Distributed lease-based locking with TTL auto-expiry, renewal heartbeat, deadlock detection, and adapter-based storage for TypeScript",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "lint": "tsc --noEmit",
+    "test": "jest --coverage",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "lease",
+    "lock",
+    "distributed",
+    "ttl",
+    "mutex",
+    "deadlock",
+    "typescript",
+    "concurrency"
+  ],
+  "author": "AVANT-ICONIC",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ava-avant-iconic/ts-lease-lock.git"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.2",
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
